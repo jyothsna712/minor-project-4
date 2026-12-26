@@ -1,0 +1,31 @@
+.app { max-width: 820px; margin: auto; padding: 3rem 1.2rem; }
+header, nav, form, .filters, .card, .note div { display: flex; gap: .7rem; flex-wrap: wrap; }
+header { flex-direction: column; align-items: center; gap: 1.4rem; margin-bottom: 2rem; }
+h1 { font: italic 600 3.8rem 'Cormorant Garamond', serif; color: var(--gold); }
+button.active, button.primary { background: var(--gold); border-color: var(--gold); color: #0a241e; font-weight: 500; }
+form { padding: 1.4rem; background: #ffffff0d; border: 1px solid var(--line); outline: 1px solid var(--line); outline-offset: 5px; box-shadow: 0 20px 50px #0006; }
+form input:not([type='date']) { flex: 1; min-width: 180px; }
+textarea { width: 100%; resize: vertical; }
+.filters { margin: 1.4rem 0; align-items: center; }
+.filters span { margin-left: auto; color: var(--gold); }
+.progress { display: block; margin-top: 2rem; font-weight: 300; }
+progress { display: block; width: 100%; height: 4px; margin-top: .5rem; appearance: none; border: 0; }
+progress::-webkit-progress-bar { background: #ffffff1a; }
+progress::-webkit-progress-value { background: var(--gold); transition: width .3s; }
+progress::-moz-progress-bar { background: var(--gold); }
+ul { list-style: none; display: grid; gap: .8rem; }
+.card { background: #f4efe3; color: #10342b; border-radius: 4px; padding: 1.1rem; align-items: center; overflow-wrap: anywhere; box-shadow: 0 10px 25px #0004; }
+.card button { background: transparent; border-color: #10342b40; }
+.card button:hover { border-color: #10342b; }
+.grow { flex: 1; min-width: 0; }
+small { opacity: .7; }
+input[type='checkbox'] { width: 1.2rem; height: 1.2rem; accent-color: #1d5446; }
+.done p { text-decoration: line-through; opacity: .5; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 1.2rem; }
+.note { flex-direction: column; align-items: flex-start; border-top: 5px solid; }
+.personal { border-top-color: #a9505f; }
+.study { border-top-color: #b08a3e; }
+.work { border-top-color: #2f6f8f; }
+.note h2 { font: 600 1.7rem 'Cormorant Garamond', serif; }
+.note p { white-space: pre-wrap; flex: 1; }
+.empty { text-align: center; padding: 2.5rem; font: italic 600 1.5rem 'Cormorant Garamond', serif; color: var(--gold); }
